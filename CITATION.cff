@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with the paper."
+title: "Code and data for \"Quantum steady states under resetting: sharp restart is optimal\""
+type: software
+version: "1.0"
+authors:
+  - family-names: Freedman
+    given-names: Daniel
+    affiliation: Tel Aviv University
+license: MIT
+repository-code: "https://github.com/ai-scaramouche/qsr-sharp-restart"
+keywords:
+  - stochastic resetting
+  - sharp restart
+  - quantum steady states
+  - entanglement
