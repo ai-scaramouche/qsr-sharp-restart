@@ -2,7 +2,7 @@
 
 Code and data for the paper
 
-> Daniel Freedman, *Quantum steady states under resetting: sharp restart is optimal* (2026). arXiv link to follow.
+> Daniel Freedman, *Quantum steady states under resetting: sharp restart is optimal*, [arXiv:2612.35658](https://arxiv.org/abs/2612.35658) (2026).
 
 The scripts reproduce every figure and every number in the paper and its Supplemental Material. All models are two qubits in discrete time, one step being $U = e^{-iH}$. Stationary states are computed exactly, as filters on the eigenphase differences of $U$, so no sum over ages is truncated.
 
